@@ -1,0 +1,15 @@
+{
+  "name": "@modial/basinsync",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --experimental-sqlite --watch src/index.js",
+    "graft:build:mac": "cd ../../orbitinghail/graft && LIBCLANG_PATH=/Library/Developer/CommandLineTools/usr/lib DYLD_LIBRARY_PATH=/Library/Developer/CommandLineTools/usr/lib cargo build --package graft-ext",
+    "start": "node --experimental-sqlite src/index.js"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.19.6",
+    "hono": "^4.10.7"
+  }
+}
