@@ -1,0 +1,18 @@
+[submodule "repoverse/github.com/orbitinghail/graft"]
+	path = repoverse/github.com/orbitinghail/graft
+	url = https://github.com/orbitinghail/graft.git
+[submodule "repoverse/github.com/seaweedfs/seaweedfs"]
+	path = repoverse/github.com/seaweedfs/seaweedfs
+	url = https://github.com/seaweedfs/seaweedfs.git
+[submodule "repoverse/github.com/casdoor/casdoor"]
+	path = repoverse/github.com/casdoor/casdoor
+	url = https://github.com/casdoor/casdoor.git
+[submodule "repoverse/github.com/tursodatabase/libsql"]
+	path = repoverse/github.com/tursodatabase/libsql
+	url = https://github.com/tursodatabase/libsql.git
+[submodule "repoverse/github.com/tursodatabase/libsql-js"]
+	path = repoverse/github.com/tursodatabase/libsql-js
+	url = https://github.com/tursodatabase/libsql-js.git
+[submodule "repoverse/github.com/orbitinghail/sqlite-plugin"]
+	path = repoverse/github.com/orbitinghail/sqlite-plugin
+	url = https://github.com/orbitinghail/sqlite-plugin.git

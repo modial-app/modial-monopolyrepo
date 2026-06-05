@@ -1,0 +1,27 @@
+{
+  "name": "@modial/basinsync",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsgo --noEmit",
+    "check:tests": "tsgo -p tsconfig.test.json",
+    "build": "tsgo",
+    "build:watch": "tsgo --watch --preserveWatchOutput",
+    "dev": "pnpm build && sh -c 'pnpm build:watch & node --experimental-sqlite --watch dist/index.js; status=$?; kill $! 2>/dev/null; exit $status'",
+    "test": "pnpm build && NODE_OPTIONS=--experimental-sqlite vitest run",
+    "seaweed:install": "cd ../../seaweedfs/seaweedfs/weed && make install && go build",
+    "seaweed:mini": "AWS_SECRET_ACCESS_KEY=insecure AWS_ACCESS_KEY_ID=anonymous S3_BUCKET=basinsync-bucket ../../seaweedfs/seaweedfs/weed/weed mini -dir=./.seaweed",
+    "graft:build:mac": "cd ../../orbitinghail/graft && LIBCLANG_PATH=/Library/Developer/CommandLineTools/usr/lib DYLD_LIBRARY_PATH=/Library/Developer/CommandLineTools/usr/lib cargo build --package graft-ext",
+    "start": "pnpm build && node --experimental-sqlite dist/index.js"
+  },
+  "dependencies": {
+    "@elysiajs/node": "^1.4.5",
+    "elysia": "^1.4.28"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "@typescript/native-preview": "7.0.0-dev.20260603.1",
+    "vitest": "^4.1.8"
+  }
+}
